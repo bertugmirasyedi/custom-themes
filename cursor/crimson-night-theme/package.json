@@ -1,0 +1,22 @@
+{
+  "name": "crimson-night-theme",
+  "displayName": "Crimson Night",
+  "description": "A bold dark theme with deep burgundy and vibrant red accents - strict 4-color palette",
+  "version": "1.0.0",
+  "publisher": "bertugmirasyedi",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Crimson Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/crimson-night-color-theme.json"
+      }
+    ]
+  }
+}

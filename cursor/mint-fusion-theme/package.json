@@ -1,0 +1,22 @@
+{
+  "name": "mint-fusion-theme",
+  "displayName": "Mint Fusion",
+  "description": "A fresh dark theme with vibrant mint green, coral pink, and teal accents",
+  "version": "1.0.0",
+  "publisher": "bertugmirasyedi",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mint Fusion",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mint-fusion-color-theme.json"
+      }
+    ]
+  }
+}

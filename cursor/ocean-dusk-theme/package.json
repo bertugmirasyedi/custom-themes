@@ -1,0 +1,22 @@
+{
+  "name": "ocean-dusk-theme",
+  "displayName": "Ocean Dusk",
+  "description": "A sophisticated dark theme with deep navy blues and warm cream accents",
+  "version": "1.0.0",
+  "publisher": "bertugmirasyedi",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ocean Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ocean-dusk-color-theme.json"
+      }
+    ]
+  }
+}
